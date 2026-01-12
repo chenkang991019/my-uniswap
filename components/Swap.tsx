@@ -286,11 +286,11 @@ export default function Swap() {
   return (
     <div ref={containerRef} className="w-full max-w-[480px] mx-auto mt-20">
       {/* 头部 */}
-      <div className="flex justify-end items-center mb-4 px-2">
-        {/* <div className="flex gap-4 text-slate-400 font-medium">
+      <div className="flex justify-between items-center mb-4 px-2">
+        <div className="flex gap-4 text-slate-400 font-medium">
           <button className="text-white">Swap</button>
-          <button className="hover:text-white transition">Pool</button>
-        </div> */}
+          {/* <button className="hover:text-white transition">Pool</button> */}
+        </div>
         <div className="flex gap-2">
           {/* <ConnectButton showBalance={false} chainStatus="icon" /> */}
 

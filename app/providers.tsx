@@ -14,7 +14,6 @@ import { WagmiProvider, http } from "wagmi";
 import "@rainbow-me/rainbowkit/styles.css";
 
 const { wallets } = getDefaultWallets();
-console.log("当前的项目ID:", process.env.NEXT_PUBLIC_RPC_URL);
 const projectId =
   process.env.NEXT_PUBLIC_PROJECT_ID || "cb4d11f64e1d082ff0754a462235ab49";
 const config = getDefaultConfig({

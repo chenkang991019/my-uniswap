@@ -1,13 +1,13 @@
 "use client";
-import Link from "next/link";
-import { usePathname } from "next/navigation";
+// import Link from "next/link";
+// import { usePathname } from "next/navigation";
 
 import { ConnectButton } from "@rainbow-me/rainbowkit";
 
 export default function Header() {
-  const pathname = usePathname();
-  // 判断链接是否激活的辅助函数
-  const isActive = (path: string) => pathname === path;
+  //   const pathname = usePathname();
+  //   // 判断链接是否激活的辅助函数
+  //   const isActive = (path: string) => pathname === path;
   return (
     /* 导航栏 */
     <div className="sticky top-0 z-50 bg-black text-white bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-pink-900/20 via-black to-black selection:bg-pink-500/30">
@@ -20,7 +20,7 @@ export default function Header() {
           </h1>
 
           {/* 左侧：导航链接 */}
-          <div className="flex bg-slate-900/50 p-1 rounded-xl border border-slate-800 backdrop-blur-sm ml-12">
+          {/* <div className="flex bg-slate-900/50 p-1 rounded-xl border border-slate-800 backdrop-blur-sm ml-12">
             <Link
               href="/"
               className={`px-6 py-2 rounded-lg font-bold transition-all duration-300 ${
@@ -40,8 +40,8 @@ export default function Header() {
               }`}
             >
               Pool
-            </Link>
-          </div>
+            </Link> 
+          </div> */}
         </div>
 
         <ConnectButton showBalance={false} />
