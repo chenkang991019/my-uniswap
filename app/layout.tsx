@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { Providers } from "./providers"; // 引入
+// layout.tsx
+import { Toaster } from "sonner"; // <--- 引入
+import Header from "../components/Header"; // <--- 引入
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -18,7 +21,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
-        <Providers>{children}</Providers>
+        <Providers>
+          <div className="h-screen bg-black">
+            <Header />
+            {children}
+            <Toaster position="top-right" theme="dark" />
+          </div>
+        </Providers>
       </body>
     </html>
   );
